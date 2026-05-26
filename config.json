@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderrrocess",
+        "uuid": 1769600,
+        "checksum": "l636s"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
